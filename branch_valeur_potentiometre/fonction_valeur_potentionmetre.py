@@ -19,7 +19,7 @@ from machine import ADC, Pin
 #   - Potentiomètre X → GPIO 26 (ADC0)
 #   - Potentiomètre Y → GPIO 27 (ADC1)
 #
-# ⚠️ Important :
+#  Important :
 #   - Les potentiomètres doivent être alimentés en 3.3 V (compatible Pico).
 #   - La masse (GND) doit être commune.
 # ------------------------------------------------------------
